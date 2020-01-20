@@ -1,2 +1,2 @@
-|name||place||animal||thing||
-|shub||hubli||dog||pen||
+||name||place||animal||thing||
+||shub||hubli||dog||pen||
